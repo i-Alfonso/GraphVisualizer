@@ -1,0 +1,41 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "v0"
+    },
+    {
+      "id": "v1"
+    },
+    {
+      "id": "v2"
+    },
+    {
+      "id": "v3"
+    }
+  ],
+  "links": [
+    {
+      "source": "v0",
+      "target": "v1"
+    },
+    {
+      "source": "v1",
+      "target": "v2"
+    },
+    {
+      "source": "v2",
+      "target": "v3"
+    },
+    {
+      "source": "v3",
+      "target": "v0"
+    },
+    {
+      "source": "v1",
+      "target": "v3"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "v0_0"
+    },
+    {
+      "id": "v0_1"
+    },
+    {
+      "id": "v0_2"
+    },
+    {
+      "id": "v0_3"
+    },
+    {
+      "id": "v1_0"
+    },
+    {
+      "id": "v1_1"
+    },
+    {
+      "id": "v1_2"
+    },
+    {
+      "id": "v1_3"
+    },
+    {
+      "id": "v2_0"
+    },
+    {
+      "id": "v2_1"
+    },
+    {
+      "id": "v2_2"
+    },
+    {
+      "id": "v2_3"
+    },
+    {
+      "id": "v3_0"
+    },
+    {
+      "id": "v3_1"
+    },
+    {
+      "id": "v3_2"
+    },
+    {
+      "id": "v3_3"
+    }
+  ],
+  "links": [
+    {
+      "source": "v0_0",
+      "target": "v1_0"
+    },
+    {
+      "source": "v0_0",
+      "target": "v0_1"
+    },
+    {
+      "source": "v0_1",
+      "target": "v1_1"
+    },
+    {
+      "source": "v0_1",
+      "target": "v0_2"
+    },
+    {
+      "source": "v0_2",
+      "target": "v1_2"
+    },
+    {
+      "source": "v0_2",
+      "target": "v0_3"
+    },
+    {
+      "source": "v0_3",
+      "target": "v1_3"
+    },
+    {
+      "source": "v1_0",
+      "target": "v2_0"
+    },
+    {
+      "source": "v1_0",
+      "target": "v1_1"
+    },
+    {
+      "source": "v1_1",
+      "target": "v2_1"
+    },
+    {
+      "source": "v1_1",
+      "target": "v1_2"
+    },
+    {
+      "source": "v1_2",
+      "target": "v2_2"
+    },
+    {
+      "source": "v1_2",
+      "target": "v1_3"
+    },
+    {
+      "source": "v1_3",
+      "target": "v2_3"
+    },
+    {
+      "source": "v2_0",
+      "target": "v3_0"
+    },
+    {
+      "source": "v2_0",
+      "target": "v2_1"
+    },
+    {
+      "source": "v2_1",
+      "target": "v3_1"
+    },
+    {
+      "source": "v2_1",
+      "target": "v2_2"
+    },
+    {
+      "source": "v2_2",
+      "target": "v3_2"
+    },
+    {
+      "source": "v2_2",
+      "target": "v2_3"
+    },
+    {
+      "source": "v2_3",
+      "target": "v3_3"
+    },
+    {
+      "source": "v3_0",
+      "target": "v3_1"
+    },
+    {
+      "source": "v3_1",
+      "target": "v3_2"
+    },
+    {
+      "source": "v3_2",
+      "target": "v3_3"
+    }
+  ]
+}

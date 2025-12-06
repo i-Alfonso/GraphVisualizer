@@ -1,0 +1,61 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "v0"
+    },
+    {
+      "id": "v1"
+    },
+    {
+      "id": "v2"
+    },
+    {
+      "id": "v3"
+    },
+    {
+      "id": "v4"
+    },
+    {
+      "id": "v5"
+    },
+    {
+      "id": "v6"
+    },
+    {
+      "id": "v7"
+    }
+  ],
+  "links": [
+    {
+      "source": "v0",
+      "target": "v1"
+    },
+    {
+      "source": "v0",
+      "target": "v2"
+    },
+    {
+      "source": "v0",
+      "target": "v3"
+    },
+    {
+      "source": "v0",
+      "target": "v4"
+    },
+    {
+      "source": "v0",
+      "target": "v5"
+    },
+    {
+      "source": "v0",
+      "target": "v6"
+    },
+    {
+      "source": "v0",
+      "target": "v7"
+    }
+  ]
+}

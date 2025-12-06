@@ -1,0 +1,81 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "v000"
+    },
+    {
+      "id": "v001"
+    },
+    {
+      "id": "v010"
+    },
+    {
+      "id": "v011"
+    },
+    {
+      "id": "v100"
+    },
+    {
+      "id": "v101"
+    },
+    {
+      "id": "v110"
+    },
+    {
+      "id": "v111"
+    }
+  ],
+  "links": [
+    {
+      "source": "v000",
+      "target": "v001"
+    },
+    {
+      "source": "v000",
+      "target": "v010"
+    },
+    {
+      "source": "v000",
+      "target": "v100"
+    },
+    {
+      "source": "v001",
+      "target": "v011"
+    },
+    {
+      "source": "v001",
+      "target": "v101"
+    },
+    {
+      "source": "v010",
+      "target": "v011"
+    },
+    {
+      "source": "v010",
+      "target": "v110"
+    },
+    {
+      "source": "v011",
+      "target": "v111"
+    },
+    {
+      "source": "v100",
+      "target": "v101"
+    },
+    {
+      "source": "v100",
+      "target": "v110"
+    },
+    {
+      "source": "v101",
+      "target": "v111"
+    },
+    {
+      "source": "v110",
+      "target": "v111"
+    }
+  ]
+}

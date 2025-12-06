@@ -1,0 +1,74 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "c1_0"
+    },
+    {
+      "id": "c1_1"
+    },
+    {
+      "id": "c1_2"
+    },
+    {
+      "id": "c1_3"
+    },
+    {
+      "id": "c2_0"
+    },
+    {
+      "id": "c2_1"
+    },
+    {
+      "id": "c2_2"
+    }
+  ],
+  "links": [
+    {
+      "source": "c1_0",
+      "target": "c1_1"
+    },
+    {
+      "source": "c1_0",
+      "target": "c1_2"
+    },
+    {
+      "source": "c1_0",
+      "target": "c1_3"
+    },
+    {
+      "source": "c1_1",
+      "target": "c1_2"
+    },
+    {
+      "source": "c1_1",
+      "target": "c1_3"
+    },
+    {
+      "source": "c1_2",
+      "target": "c1_3"
+    },
+    {
+      "source": "c2_0",
+      "target": "c2_1"
+    },
+    {
+      "source": "c2_0",
+      "target": "c2_2"
+    },
+    {
+      "source": "c2_1",
+      "target": "c2_2"
+    },
+    {
+      "source": "c1_0",
+      "target": "c2_0"
+    },
+    {
+      "source": "c1_2",
+      "target": "c2_1"
+    }
+  ]
+}

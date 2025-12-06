@@ -1,0 +1,138 @@
+QMainWindow {
+    background: #F4F6F8;
+    font-family: 'Montserrat', 'Roboto', 'Segoe UI', sans-serif;
+    color: #FFFFFF;
+}
+
+#infoPanel {
+    background: #1B1F3B;
+    border-radius: 10px;
+}
+
+#titleLabel {
+    font-size: 22px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+#subtitleLabel {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #D1D3D4;
+}
+
+#infoFrame {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid #5C6BC0;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+QLabel {
+    color: #FFFFFF;
+}
+
+#graphPanel {
+    background: #FFFFFF;
+    border-radius: 12px;
+}
+
+QComboBox {
+    background: #5C6BC0;
+    color: #FFFFFF;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #7E57C2;
+}
+QComboBox QAbstractItemView {
+    background: #1B1F3B;
+    color: #FFFFFF;
+    selection-background-color: #3D5AFE;
+    selection-color: #FFFFFF;
+    border: 1px solid #5C6BC0;
+}
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+    background: #5C6BC0;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+QComboBox::down-arrow {
+    image: url(assets/caret-abajo.png);
+    width: 12px;
+    height: 12px;
+    margin-right: 8px;
+}
+
+QPushButton {
+    background: #5C6BC0;
+    color: #FFFFFF;
+    border-radius: 10px;
+    padding: 10px 14px;
+    border: 1px solid #3D5AFE;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background: #3D5AFE;
+}
+
+QPushButton:pressed {
+    background: #1B1F3B;
+}
+
+#loadButton {
+    qproperty-icon: url(assets/CargarGrafo.png);
+    qproperty-iconSize: 18px 18px;
+}
+#backButton {
+    qproperty-icon: url(assets/Retroceder.png);
+    qproperty-iconSize: 18px 18px;
+}
+#nextButton {
+    qproperty-icon: url(assets/siguientePaso.png);
+    qproperty-iconSize: 18px 18px;
+}
+#playButton {
+    qproperty-icon: url(assets/ejecutar.png);
+    qproperty-iconSize: 18px 18px;
+}
+#fastPlayButton {
+    qproperty-icon: url(assets/EjecucionRapida.png);
+    qproperty-iconSize: 18px 18px;
+}
+#pauseButton {
+    qproperty-icon: url(assets/Pausar.png);
+    qproperty-iconSize: 18px 18px;
+}
+#resetButton {
+    qproperty-icon: url(assets/reiniciar.png);
+    qproperty-iconSize: 18px 18px;
+}
+
+#planarityCheckBox {
+    color: #FFFFFF;
+}
+
+#timelineFrame {
+    background: #F4F6F8;
+    border: 1px solid #D1D3D4;
+    border-radius: 8px;
+}
+
+#timelineLabel {
+    color: #1B1F3B;
+    font-weight: 600;
+}
+
+QListWidget {
+    background: #FFFFFF;
+    border: 1px solid #D1D3D4;
+    border-radius: 6px;
+    color: #1B1F3B;
+}
+QListWidget::item:selected {
+    background: #5C6BC0;
+    color: #FFFFFF;
+}
